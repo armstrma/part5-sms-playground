@@ -1,0 +1,13 @@
+// Public pages reviewed when modeling this playground's structure and terminology.
+// No branding, text or UI was copied; only common module concepts were mirrored.
+export const PLATFORMS = [
+  { name: 'ARGUS PRISM SMS', url: 'https://www.argus.aero/safety/prism-sms', took: 'Safety Reporting Program tool with a step-by-step Safety Risk Assessment workflow, configurable risk matrix, Risk Assessment Tool feeding a Company Risk Profile, Internal Evaluation Program checklists, corrective-action assurance checks.' },
+  { name: 'ARGUS PRISM: how tools map to the SMS framework (PDF)', url: 'https://safetymaterials.argus.aero/wp-content/uploads/2025/09/How-PRISM-SMS-Aligns-with-the-12-Elements-of-SMS-2023-2.pdf', took: 'Four-pillar navigation; SRM sequence: identify, assess initial risk, develop controls, assess residual risk, implement and follow up.' },
+  { name: 'Baldwin SMS (Baldwin Safety & Compliance, part of Portside)', url: 'https://portside.co/products/baldwin-safety-management-system/', took: 'Named / anonymous reporting routed to follow-up, hazard log linked to reports, investigations and audits, SPIs and dashboards, audit manager, required-read bulletins, role-based access.' },
+  { name: 'VectorSMS', url: 'https://vectorsafetysms.com/', took: 'Hazard reports that can be filed anonymously (see its public API docs), role-based access for pilots, mechanics and safety managers, assurance workflows that track findings and control effectiveness.' },
+  { name: 'VOCUS SMS (Polaris Aero) brochure (PDF)', url: 'https://www.polarisaero.com/wp-content/uploads/VOCUS-SMS-Brochure-V2.pdf', took: 'Hazard register, corrective action plan, SPIs, read-and-acknowledge, audit checklist generator, risk control approval authority.' },
+  { name: 'Ideagen Q-Pulse (training catalog)', url: 'https://www.ideagenacademy.com/catalog/view/curriculum/id/1060/name/Q-Pulse', took: 'Occurrence and incident modules, audit module raising non-conformances vs observations, CA/PA records with owners, target dates and staged closure.' },
+  { name: 'Wyvern', url: 'https://www.wyvernltd.com/', took: 'Context only: third-party audit and safety standards for charter operators. Voluntary ratings do not replace Part 5 compliance.' },
+  { name: 'FAA Part 5 SMS gap analysis tool (PDF)', url: 'https://www.faa.gov/faa-aviation-safety-outreach/just-in-time/gap-tool-all-org-except-individual.pdf', took: 'Requirement-by-requirement gap assessment with the location of existing evidence, the model for the Declaration Readiness page.' },
+  { name: 'FAA SMS Voluntary Program overview', url: 'https://www.faa.gov/media/95216', took: 'Background on the FAA\u2019s voluntary SMS program.' },
+];
