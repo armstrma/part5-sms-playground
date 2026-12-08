@@ -42,7 +42,7 @@ export function RatingBadge({ rating, matrix }: { rating?: RiskRating; matrix: M
   const s = matrix.severity.find((x) => x.value === rating.severity)?.name;
   return (
     <span title={`${l} \u00d7 ${s}`}>
-      <RiskBadge level={lvl} /> <small className="muted">{l} \u00d7 {s}</small>
+      <RiskBadge level={lvl} /> <small className="muted">{l} × {s}</small>
     </span>
   );
 }

@@ -30,6 +30,7 @@ describe('UI smoke test', () => {
           window.dispatchEvent(new HashChangeEvent('hashchange'));
         });
         expect(el.querySelector('h1')?.textContent, `route ${r} as ${role}`).toBeTruthy();
+        expect(el.textContent, `literal unicode escape on ${r}`).not.toMatch(/\\u[0-9a-f]{4}/i);
       }
     }
     await act(async () => root.unmount());
